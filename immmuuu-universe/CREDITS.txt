@@ -1,0 +1,4 @@
+Stickers: OpenMoji (openmoji.org), CC BY-SA 4.0.
+Fonts: Great Vibes, Caveat, Cormorant Garamond, DM Sans, SIL Open Font License (see assets/fonts).
+Backgrounds: original artwork generated for this project (not photographs).
+Sunflower bouquet, fields, flower and petal stickers: original art drawn by make_flowers.py.
